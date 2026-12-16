@@ -40,6 +40,6 @@ Website: [https://weluvtools.com](https://weluvtools.com)
 
 - **Website:** https://weluvtools.com
 - **X (Twitter):** https://x.com/WeLuvTools
-- **YouTube:** https://www.youtube.com/@WeLuvTools
+- **YouTube:** https://www.youtube.com/@WeLuvTools || [https://www.youtube.com/@Soluzion](https://youtu.be/dlyVMNK7-Tg)
 - **LinkedIn:** https://www.linkedin.com/in/weluvtools-wlt-733799422/
 - **Product Hunt:** https://www.producthunt.com/@weluvtools
